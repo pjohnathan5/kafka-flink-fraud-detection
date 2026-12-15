@@ -1,0 +1,34 @@
+# Tool and skill folders
+.claude/
+.agents/
+.windsurf/
+CLAUDE.md
+NOTES.md
+skills-lock.json
+
+# Build output
+target/
+out/
+lib/
+*.class
+*.jar
+
+# Editors
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+application-local.*
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
